@@ -10,7 +10,11 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+        "http://localhost:5173",
+        "http://localhost:4173",
+        "https://employee-frontend-mine-d596.vercel.app"
+})
 public class EController {
 
     @Autowired
