@@ -13,7 +13,8 @@ import java.util.List;
 @CrossOrigin(origins = {
         "http://localhost:5173",
         "http://localhost:4173",
-        "https://employee-frontend-mine-d596.vercel.app"
+        "https://employee-frontend-mine-d596.vercel.app",
+        "https://ems-frontend-new-cyan.vercel.app"
 })
 public class EController {
 
