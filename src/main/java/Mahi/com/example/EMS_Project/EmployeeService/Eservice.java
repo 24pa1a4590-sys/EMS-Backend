@@ -39,6 +39,8 @@ public class Eservice {
             existingEmployee.setEmail(employee.getEmail());
             existingEmployee.setDepartment(employee.getDepartment());
             existingEmployee.setSalary(employee.getSalary());
+            existingEmployee.setContact(employee.getContact());
+            existingEmployee.setStatus(employee.getStatus());
 
             return repo.save(existingEmployee);
         }
