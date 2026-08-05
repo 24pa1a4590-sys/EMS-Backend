@@ -29,7 +29,7 @@ public class EController {
     }
 
     @GetMapping("/employees/{id}")
-    public ResponseEntity<Employee> getEmployeeById(@PathVariable int id) {
+    public ResponseEntity<Employee> getEmployeeById(@PathVariable Long id) {
         Employee employee = service.getEmployeeById(id);
 
         if (employee != null)
@@ -48,7 +48,7 @@ public class EController {
     }
     @PutMapping("/employees/{id}")
     public ResponseEntity<Employee> updateEmployee(
-            @PathVariable int id,
+            @PathVariable Long id,
             @RequestBody Employee employee) {
 
         Employee updatedEmployee = service.updateEmployee(id, employee);
@@ -61,7 +61,7 @@ public class EController {
     }
     @DeleteMapping("/employees/{id}")
     public ResponseEntity<String> deleteEmployee(
-            @PathVariable int id) {
+            @PathVariable Long id) {
 
         boolean deleted = service.deleteEmployee(id);
 

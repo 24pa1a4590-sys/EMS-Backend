@@ -15,10 +15,10 @@ public class Eservice {
 
     public List<Employee> getAllEmployees() {
 
-         return repo.findAll();
+         return repo.findAllByOrderByIdAsc();
     }
 
-    public Employee getEmployeeById(int id) {
+    public Employee getEmployeeById(Long id) {
 
         return repo.findById(id).orElse(new Employee());
     }
@@ -28,7 +28,7 @@ public class Eservice {
         return repo.save(e);
     }
 
-    public Employee updateEmployee(int id, Employee employee) {
+    public Employee updateEmployee(Long id, Employee employee) {
 
             Employee existingEmployee =
                     repo.findById(id)
@@ -45,7 +45,7 @@ public class Eservice {
             return repo.save(existingEmployee);
         }
 
-    public boolean deleteEmployee(int id) {
+    public boolean deleteEmployee(Long id) {
 
 
             if (repo.existsById(id)) {
