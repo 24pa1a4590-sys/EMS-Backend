@@ -16,9 +16,8 @@ A RESTful backend service for the Employee Management System built using Spring 
 https://ems-backend-33in.onrender.com
 
 ## Frontend Repository
-
-https://github.com/mahimithareddyyy/EMS-Frontend-New
+https://github.com/24pa1a4590-sys/EMS-Frontend
 
 ## Author
 
-Mahimitha Reddy
+Venkat Nikhil
